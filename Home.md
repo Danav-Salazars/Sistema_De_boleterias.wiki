@@ -1,4 +1,4 @@
-# Sistema_De_boleterias
+# Sistema De Boleterias
 
 | Nombre                         | Rol           |
 |--------------------------------|---------------|
