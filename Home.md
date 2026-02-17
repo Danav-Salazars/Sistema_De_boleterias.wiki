@@ -1,1 +1,1 @@
-Welcome to the Sistema_De_boleterias wiki!
+Bienvenidos a wiki Sistema_De_boleterias
